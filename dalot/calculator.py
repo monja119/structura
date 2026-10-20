@@ -12,11 +12,11 @@ class Resultat:
 
     @property
     def epaisseur_min_cm(self) -> Decimal:
-        return self.epaisseur_min_m * 100
+        return self.epaisseur_min_m * 1000
 
     @property
     def epaisseur_max_cm(self) -> Decimal:
-        return self.epaisseur_max_m * 100
+        return self.epaisseur_max_m * 1000
 
 
 def calculer_epaisseur(portee_m: Decimal) -> Resultat:
